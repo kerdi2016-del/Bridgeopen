@@ -28,3 +28,34 @@ Community feedback, feature suggestions, and contributions are welcome.
 
 ## License
 Released under the MIT License.
+## Installation
+
+Requires Python 3.11 or later.
+No external dependencies are required.
+
+```bash
+git clone https://github.com/kerdi2016-del/Bridgeopen.git
+cd Bridgeopen
+python bridgeopen.py
+```
+
+## Available Features
+
+- SHA-256 checksum generation
+- File integrity verification
+- Basic password strength analysis
+- File information utilities
+
+## Running Tests
+
+```bash
+python -m unittest discover -v
+```
+
+Automated testing is configured for Python
+3.11, 3.12, and 3.13 through GitHub Actions.
+
+## Security Notice
+
+Password strength analysis is educational
+and does not guarantee password security.
